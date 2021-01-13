@@ -7,7 +7,7 @@
 <p><a href="https://longc1.xyz/" rel="nofollow">https://longc1.xyz/</a></p>
 <p><a href="https://longc2.xyz/" rel="nofollow">https://longc2.xyz/</a></p>
 <p><a href="https://longc3.xyz/" rel="nofollow">https://longc3.xyz/</a></p>
-请收藏好本页面，避免更换网址后找不到！
+<p><a href="xx" rel="nofollow">请收藏好本页面，避免更换网址后找不到！</a></p>
 <p><a href="https://www.longc1.xyz/" rel="nofollow">点击访问</a></p>
 <p><a href="https://www.longc2.xyz/" rel="nofollow">点击访问</a></p>
 <p><a href="https://www.longc3.xyz/" rel="nofollow">点击访问</a></p>
