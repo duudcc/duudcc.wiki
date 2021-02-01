@@ -1,3 +1,5 @@
+<p><a href="https://www.obakshop.com/" rel="nofollow">https://www.obakshop.com/</a></p>
+<p><a href="https://www.widlink.com/" rel="nofollow">https://www.widlink.com/</a></p>
 <p><a href="https://www.longc1.xyz/" rel="nofollow">https://www.longc1.xyz/</a></p>
 <p><a href="https://www.longc2.xyz/" rel="nofollow">https://www.longc2.xyz/</a></p>
 <p><a href="https://www.longc3.xyz/" rel="nofollow">https://www.longc3.xyz/</a></p>
