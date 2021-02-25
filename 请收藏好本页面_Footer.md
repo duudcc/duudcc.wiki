@@ -9,10 +9,5 @@
 <p><a href="https://longc1.xyz/" rel="nofollow">https://longc1.xyz/</a></p>
 <p><a href="https://longc2.xyz/" rel="nofollow">https://longc2.xyz/</a></p>
 <p><a href="https://longc3.xyz/" rel="nofollow">https://longc3.xyz/</a></p>
-<p><a>请收藏好本页面，避免更换网址后找不到！</a></p>
-<p><a href="https://www.longc1.xyz/" rel="nofollow">点击访问</a></p>
-<p><a href="https://www.longc2.xyz/" rel="nofollow">点击访问</a></p>
-<p><a href="https://www.longc3.xyz/" rel="nofollow">点击访问</a></p>
-<p><a href="https://www.duudcc.xyz/" rel="nofollow">点击访问</a></p>
-<p><a href="https://www.wgdh6.xyz/" rel="nofollow">点击访问</a></p>
-<p><a href="https://www.duudcc.com/" rel="nofollow">点击访问</a></p>
+<p><a>推荐截图本页面，然后用qq或者微信收藏好图片</a></p>
+<p><a>菜鸟提示：《qq邮箱使用方法》qq搜索邮箱，选择订阅号（qq邮箱提醒）然后进入邮箱就可以开通自己的qq邮箱</a></p>
